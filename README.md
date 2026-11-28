@@ -1,7 +1,5 @@
 # Sweety Kumari 👩‍💻
 
-#### *"Building CampusInbox"*
-
 ### 🙋‍♀️ About Me
 
 - Associate Test Engineer @ Yamaha Motor Solutions: built 100+ Selenium automation scripts and tested multi-level approval workflows with SQL data validation on PostgreSQL.

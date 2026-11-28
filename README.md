@@ -4,7 +4,7 @@
 
 ### 🙋‍♀️ About Me
 
-- Associate Test Engineer @ Yamaha Motor Solutions: built 100+ Selenium automation scripts (30% less manual effort, 90% test reliability) and tested multi-level approval workflows with SQL data validation on PostgreSQL.
+- Associate Test Engineer @ Yamaha Motor Solutions: built 100+ Selenium automation scripts and tested multi-level approval workflows with SQL data validation on PostgreSQL.
 - Building CampusInbox: a full-stack job alert platform (Python, FastAPI, React, PostgreSQL) with automated daily email delivery and CI/CD.
 - Research Intern @ IMD, Govt of India: trained YOLOv8 models for cyclone detection on 500+ images as part of a team research project.
 - Built a deepfake detection model (EfficientNet-B0, PyTorch), deployed live on Hugging Face Spaces.
